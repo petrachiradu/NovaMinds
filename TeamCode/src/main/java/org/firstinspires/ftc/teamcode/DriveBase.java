@@ -7,7 +7,7 @@ import com.qualcomm.robotcore.hardware.HardwareMap;
 public class DriveBase {
     private DcMotor rightMotor;
     private DcMotor leftMotor;
-    private double loh;
+
 
     public void init(HardwareMap hardwareMap){
         rightMotor = hardwareMap.get(DcMotor.class, "rightMotor");
