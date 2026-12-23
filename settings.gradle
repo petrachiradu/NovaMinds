@@ -8,4 +8,4 @@ pluginManagement {
 
 include ':FtcRobotController'
 include ':TeamCode'
-
+rootProject.name = "NovaMinds"
